@@ -1,7 +1,7 @@
 (defsystem "cl-stack-tzdata"
   :version "2026.6.0.1"
   :description "IANA tzdb as a Lisp-loadable package (TZif + aliases + abbreviation index)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ()
 

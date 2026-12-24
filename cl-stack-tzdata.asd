@@ -15,7 +15,7 @@
   :in-order-to ((test-op (test-op "cl-stack-tzdata/tests"))))
 
 (defsystem "cl-stack-tzdata/tests"
-  :depends-on ("cl-stack-tzdata" "rove")
+  :depends-on ("cl-stack-tzdata" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
